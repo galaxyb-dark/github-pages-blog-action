@@ -3,8 +3,8 @@
   <h2 align="center">Github Pages Blog</h2>
   <p align="center">Create good looking blog from your markdown files on GitHub<p>
   <p align="center">
-    <a href="https://kamranahmed.info">
-    	<img src="https://img.shields.io/badge/-Sample%20Blog%20‎ ‎ -0a0a0a.svg?style=flat&colorA=0a0a0a" alt="kamranahmed.info" />
+    <a href="https://galaxyb-dark.github.io">
+    	<img src="https://img.shields.io/badge/-Sample%20Blog%20‎ ‎ -0a0a0a.svg?style=flat&colorA=0a0a0a" alt="galaxyb-dark.github.io" />
     </a>
     <a href="license">
     	<img src="https://img.shields.io/badge/License-MIT-0a0a0a.svg?style=flat&colorA=0a0a0a" alt="license mit" />
@@ -54,32 +54,32 @@ Where `title` is the blog post title shown on the homepage as well as on the pos
 
 ```json
 {
-  "title": "Kamran Ahmed",
-  "subtitle": "Lead engineer at Zalando — tech guy with an entrepreneurial spirit and knack for getting things done",
+  "title": "galaxyb-dark",
+  "subtitle": "Software Developer",
   "owner": {
-    "name": "Kamran Ahmed",
-    "email": "kamranahmed.se@gmail.com"
+    "name": "galaxyb-dark",
+    "email": ""
   },
   "social": {
-    "github": "kamranahmedse",
-    "medium": "kamranahmedse",
-    "twitter": "kamranahmedse"
+    "github": "galaxyb-dark",
+    "medium": "",
+    "twitter": ""
   },
   "newsletter": {
-    "currentCount": "2,000",
-    "revueUsername": "roadmapsh"
+    "currentCount": "",
+    "revueUsername": ""
   },
   "seo": {
-    "title": "Kamran Ahmed",
+    "title": "galaxyb-dark",
     "description": "Blog of a Software Engineer",
-    "author": "Kamran Ahmed",
+    "author": "galaxyb-dark",
     "keywords": [
       "blog",
       "developer blog",
       "engineering blog"
     ]
   },
-  "cname": "kamranahmed.info"
+  "cname": ""
 }
 ```
 
@@ -106,7 +106,7 @@ jobs:
         uses: actions/checkout@v3
 
       - name: Deploy
-        uses: kamranahmedse/github-pages-blog-action@master
+        uses: galaxyb-dark/github-pages-blog-action@master
         with:
           branch: gh-pages # Optional branch for GitHub Pages
 ```
