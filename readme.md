@@ -16,8 +16,8 @@
 
 ## Usage Example
 
-* [Codebase](https://github.com/kamranahmedse/kamranahmedse.github.io)
-* [Live Blog](https://kamranahmed.info)
+* [Codebase](https://github.com/galaxyb-dark/galaxyb-dark.github.io)
+* [Live Blog](https://galaxyb-dark.github.io)
 
 
 ## Setting Up the Blog
@@ -112,7 +112,7 @@ jobs:
         uses: actions/checkout@v3
 
       - name: Deploy
-        uses: galaxyb-dark/github-pages-blog-action@master
+        uses: galaxyb-dark/github-pages-blog-action@v0.0.10
         with:
           branch: gh-pages # Optional branch for GitHub Pages
 ```
